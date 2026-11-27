@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/Addons.js';
 import { GLTFLoader } from 'three/examples/jsm/Addons.js';
 
-const url_ground_floor='../src/assets/project/ground_floor/Manposteria_planta_baja_v2.glb'
+const url_ground_floor='src/assets/project/ground_floor/3D_Model_CV_v3_masonry_stairs_and_platform.glb'
 
 const exampleOne= async ()=>{
     const canvas= document.querySelector('#figures')
